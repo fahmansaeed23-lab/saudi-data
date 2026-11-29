@@ -1,0 +1,71 @@
+id,title,first,last
+MCOILBRENTEU,Crude Oil Prices: Brent - Europe (MCOILBRENTEU),1987-05-01,2026-10-01
+MCOILWTICO,Crude Oil Prices: West Texas Intermediate (WTI) - Cushing; Oklahoma (MCOILWTICO),1986-01-01,2026-10-01
+WTISPLC,Spot Crude Oil Price: West Texas Intermediate (WTI) (WTISPLC),1970-01-01,2026-10-01
+MHHNGSP,Henry Hub Natural Gas Spot Price (MHHNGSP),1997-01-01,2026-10-01
+PNGASEUUSDM,Global price of Natural gas; EU (PNGASEUUSDM),1992-01-01,2026-09-01
+PNGASJPUSDM,Global price of LNG; Asia (PNGASJPUSDM),1992-01-01,2026-09-01
+PALLFNFINDEXM,Global Price Index of All Commodities (PALLFNFINDEXM),1992-01-01,2026-09-01
+PNRGINDEXM,Global price of Energy index (PNRGINDEXM),1992-01-01,2026-09-01
+PFOODINDEXM,Global price of Food index (PFOODINDEXM),1992-01-01,2026-09-01
+PINDUINDEXM,Global price of Industrial Materials index (PINDUINDEXM),1992-01-01,2026-09-01
+PMETAINDEXM,Global price of Metal index (PMETAINDEXM),1992-01-01,2026-09-01
+PCOPPUSDM,Global price of Copper (PCOPPUSDM),1992-01-01,2026-09-01
+PWHEAMTUSDM,Global price of Wheat (PWHEAMTUSDM),1992-01-01,2026-09-01
+PALUMUSDM,Global price of Aluminum (PALUMUSDM),1992-01-01,2026-09-01
+PIORECRUSDM,Global price of Iron Ore (PIORECRUSDM),1992-01-01,2026-09-01
+PRAWMINDEXM,Global price of Agr. Raw Material Index (PRAWMINDEXM),1992-01-01,2026-09-01
+USREC,NBER based Recession Indicators for the United States from the Period following the Peak through the Trough (USREC),1970-01-01,2026-10-01
+INDPRO,Industrial Production: Total Index (INDPRO),1970-01-01,2026-10-01
+UNRATE,Unemployment Rate (UNRATE),1970-01-01,2026-10-01
+PAYEMS,All Employees; Total Nonfarm (PAYEMS),1970-01-01,2026-10-01
+CPIAUCSL,Consumer Price Index for All Urban Consumers: All Items in U.S. City Average (CPIAUCSL),1970-01-01,2026-10-01
+CPILFESL,Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average (CPILFESL),1970-01-01,2026-10-01
+PCEPI,Personal Consumption Expenditures: Chain-type Price Index (PCEPI),1970-01-01,2026-10-01
+UMCSENT,University of Michigan: Consumer Sentiment (UMCSENT),1970-02-01,2026-10-01
+HOUST,New Privately-Owned Housing Units Started: Total Units (HOUST),1970-01-01,2026-10-01
+PERMIT,New Privately-Owned Housing Units Authorized in Permit-Issuing Places: Total Units (PERMIT),1970-01-01,2026-10-01
+RSAFS,Advance Retail Sales: Retail Trade and Food Services (RSAFS),1992-01-01,2026-10-01
+SAHMREALTIME,Real-time Sahm Rule Recession Indicator (SAHMREALTIME),1970-01-01,2026-10-01
+RECPROUSM156N,Smoothed U.S. Recession Probabilities (RECPROUSM156N),1970-01-01,2026-09-01
+M2SL,M2 (M2SL),1970-01-01,2026-10-01
+WALCL,Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL),2003-01-01,2026-11-01
+FEDFUNDS,Federal Funds Effective Rate (FEDFUNDS),1970-01-01,2026-10-01
+TB3MS,3-Month Treasury Bill Secondary Market Rate; Discount Basis (TB3MS),1970-01-01,2026-10-01
+GS2,Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity; Quoted on an Investment Basis (GS2),1976-06-01,2026-10-01
+GS10,Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity; Quoted on an Investment Basis (GS10),1970-01-01,2026-10-01
+T10Y2Y,10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity (T10Y2Y),1976-06-01,2026-11-01
+T10Y3M,10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity (T10Y3M),1982-01-01,2026-11-01
+BAA10Y,Moody's Seasoned Baa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity (BAA10Y),1986-01-01,2026-10-01
+AAA10Y,Moody's Seasoned Aaa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity (AAA10Y),1983-01-01,2026-10-01
+BAMLH0A0HYM2,ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2),2023-12-01,2026-11-01
+VIXCLS,CBOE Volatility Index: VIX (VIXCLS),1990-01-01,2026-11-01
+NASDAQCOM,NASDAQ Composite (NASDAQCOM),1971-03-01,2026-11-01
+SP500,S&P 500 (SP500),2016-12-01,2026-11-01
+STLFSI4,St. Louis Fed Financial Stress Index (STLFSI4),1994-01-01,2026-11-01
+NFCI,Chicago Fed National Financial Conditions Index (NFCI),1971-01-01,2026-11-01
+DTWEXBGS,Nominal Broad U.S. Dollar Index (DTWEXBGS),2006-01-01,2026-10-01
+TWEXMMTH,Nominal Major Currencies U.S. Dollar Index (Goods Only) (DISCONTINUED) (TWEXMMTH),1973-01-01,2019-12-01
+DEXUSEU,U.S. Dollars to Euro Spot Exchange Rate (DEXUSEU),1999-01-01,2026-10-01
+DEXCHUS,Chinese Yuan Renminbi to U.S. Dollar Spot Exchange Rate (DEXCHUS),1981-01-01,2026-10-01
+DEXJPUS,Japanese Yen to U.S. Dollar Spot Exchange Rate (DEXJPUS),1971-01-01,2026-10-01
+DEXUSUK,U.S. Dollars to U.K. Pound Sterling Spot Exchange Rate (DEXUSUK),1971-01-01,2026-10-01
+DEXINUS,Indian Rupees to U.S. Dollar Spot Exchange Rate (DEXINUS),1973-01-01,2026-10-01
+GEPUCURRENT,Global Economic Policy Uncertainty Index: Current Price Adjusted GDP (GEPUCURRENT),1997-01-01,2026-07-01
+GEPUPPP,Global Economic Policy Uncertainty Index: PPP-Adjusted GDP (GEPUPPP),1997-01-01,2026-07-01
+USEPUINDXM,Economic Policy Uncertainty Index for United States (USEPUINDXM),1985-01-01,2026-10-01
+EUEPUINDXM,Economic Policy Uncertainty Index for Europe (EUEPUINDXM),1987-01-01,2026-10-01
+CHNMAINLANDEPU,Economic Policy Uncertainty Index: Mainland Papers for China (CHNMAINLANDEPU),1970-01-01,2026-10-01
+CP0000EZ19M086NEST,Harmonized Index of Consumer Prices: Total for Euro Area (19 Countries) (CP0000EZ19M086NEST),1996-12-01,2026-10-01
+CHNCPIALLMINMEI,Consumer Price Indices (CPIs; HICPs); COICOP 1999: Consumer Price Index: Total for China (CHNCPIALLMINMEI),1993-01-01,2025-04-01
+ECBDFR,ECB Deposit Facility Rate for Euro Area (ECBDFR),1999-01-01,2026-11-01
+IRLTLT01DEM156N,Interest Rates: Long-Term Government Bond Yields: 10-Year: Main (Including Benchmark) for Germany (IRLTLT01DEM156N),1970-01-01,2026-10-01
+IR3TIB01DEM156N,Interest Rates: 3-Month or 90-Day Rates and Yields: Interbank Rates: Total for Germany (IR3TIB01DEM156N),1970-01-01,2026-10-01
+EMVOVERALLEMV,Equity Market Volatility Tracker: Overall (EMVOVERALLEMV),1985-01-01,2026-10-01
+GDPC1,Real Gross Domestic Product (GDPC1),1970-01-01,2026-07-01
+CLVMNACSCAB1GQEA19,Real Gross Domestic Product for Euro Area (19 Countries) (CLVMNACSCAB1GQEA19),1995-01-01,2026-07-01
+JPNRGDPEXP,Real Gross Domestic Product for Japan (JPNRGDPEXP),1994-01-01,2026-07-01
+NGDPRSAXDCGBQ,Real Gross Domestic Product (GDP) for United Kingdom (NGDPRSAXDCGBQ),1970-01-01,2026-04-01
+CHNGDPNQDSMEI,National Accounts: GDP by Expenditure: Current Prices: Gross Domestic Product: Total for China (CHNGDPNQDSMEI),1992-01-01,2023-07-01
+GDP,Gross Domestic Product (GDP),1970-01-01,2026-07-01
+A191RL1Q225SBEA,Real Gross Domestic Product (A191RL1Q225SBEA),1970-01-01,2026-07-01
